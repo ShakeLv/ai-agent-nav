@@ -187,6 +187,7 @@ def init_db():
                 ("讯飞听见", "https://www.iflyrec.com", "科大讯飞 · AI语音转文字、会议记录", "", "iflyrec.com"),
                 ("石墨文档AI", "https://shimo.im/ai", "石墨 · AI辅助写作与文档协作", "", "shimo.im/ai"),
                 ("腾讯文档AI", "https://docs.qq.com/ai", "腾讯 · AI写作、智能排版与协作", "", "docs.qq.com/ai"),
+                ("Remio", "https://remio.ai", "本地优先AI记忆与知识库，索引文件、网页、会议、邮件和笔记，快速找回个人上下文", "NEW", "remio.ai"),
             ]
         },
         {

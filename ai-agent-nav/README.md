@@ -7,8 +7,8 @@
 
 ## 📋 项目概述 / Project Overview
 
-一个功能完整的国内 AI 资源导航网站，收录 **79 个国内 AI 站点**，分为 **11 个分类**，支持：  
-A comprehensive China AI resource navigation website featuring **79 Chinese AI sites** across **11 categories**, with support for:
+一个功能完整的国内 AI 资源导航网站，收录 **80 个国内 AI 站点**，分为 **11 个分类**，支持：
+A comprehensive China AI resource navigation website featuring **80 Chinese AI sites** across **11 categories**, with support for:
 
 - **🏠 公开导航页** — 浏览所有 AI 站点，分类展示，点击直达  
   **Public Navigation** — Browse all AI sites with categorized display, click to visit
@@ -27,7 +27,7 @@ A comprehensive China AI resource navigation website featuring **79 Chinese AI s
 F:\ai-agent-nav\
 ├── backend\
 │   ├── app.py         ← Flask 后端 API 服务（端口 5000）/ Flask Backend API (Port 5000)
-│   ├── seed.py        ← 数据库初始化（创建表 + 导入 79 个站点）/ DB Initialization
+│   ├── seed.py        ← 数据库初始化（创建表 + 导入 80 个站点）/ DB Initialization
 │   ├── requirements.txt ← Python 依赖列表 / Python Dependencies
 │   └── nav.db         ← SQLite 数据库文件 / SQLite Database
 ├── frontend\
@@ -366,13 +366,13 @@ CREATE TABLE admins (
 | | AI Open Source & Models | |
 | 8 | 📰 AI 资讯 & 社区 | 5 |
 | | AI News & Community | |
-| 9 | 📄 AI 办公效率 | 6 |
+| 9 | 📄 AI 办公效率 | 7 |
 | | AI Office Productivity | |
 | 10 | 🔌 AI API 聚合平台 | 5 |
 | | AI API Aggregators | |
 | 11 | 🎯 AI 设计工具 | 4 |
 | | AI Design Tools | |
-| | **合计 / Total** | **79** |
+| | **合计 / Total** | **80** |
 
 ---
 
